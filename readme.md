@@ -1,3 +1,5 @@
+
+
 # Mesh Segmentation
 
 python实现[***Hierarchical Mesh Decomposition using Fuzzy Clustering and Cuts***](https://dl.acm.org/doi/pdf/10.1145/882262.882369):
@@ -39,6 +41,8 @@ python setup.py build_ext --inplace
 ``` bash
 python main.py
 ```
+
+默认处理 `data/horse.ply`，如需处理 `data/dino.ply`，可在 `main.py` 中将 `ply = 'horse'` 改为 `ply = 'dino'`。
 
 ply格式输入和输出可以用[MeshLab](https://www.meshlab.net/#download)查看。
 
